@@ -1,0 +1,20 @@
+True|Sleep on time
+True|plan your diet
+True|have your breakfast
+True|start your first priortised work
+True|lunch break
+True|get back to your work before you sit and start working
+True|maintain less screentime
+True|balance personal and proffesional life
+False|list out things for tomorow
+False|get back to bed early
+False|Wake up early.
+False|Exercise regularly and maintain a balanced, nutritious diet.
+False|Set clear academic goals.
+False|Develop career-oriented skills.
+False|Stay updated with industry technologies.
+False|Build professional networks and meaningful connections.
+False|Take short breaks to refresh your mind.
+False|Spend quality time with family and friends.
+False|Enjoy a healthy dinner and relax.
+False|Review daily progress and plan tomorrow's goals.
